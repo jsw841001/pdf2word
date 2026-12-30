@@ -6,13 +6,13 @@
 - **平台**：Windows 10 / 11 x64
 - **许可**：[AGPL-3.0](LICENSE)
 
-> 预编译的 `PDF转Word.exe` 可从本仓库的 [Releases](https://github.com/jsw841001/pdf2word/releases) 页面下载；也可以按下方“构建”章节自行打包。运行成品不需要安装 Python、Office 组件或 OCR 引擎。
+> 预编译的 `PDF2Word-v1.2.0.exe` 可从本仓库的 [Releases](https://github.com/jsw841001/pdf2word/releases) 页面下载；也可以按下方“构建”章节自行打包。运行成品不需要安装 Python、Office 组件或 OCR 引擎。
 
 ![界面预览（已添加文件）](docs/screenshots/gui_loaded.png)
 
 ## 功能
 
-- **简单**：双击运行，点击“选择文件”或把 PDF / 文件夹拖进窗口；也可以把 PDF 直接拖到 `PDF转Word.exe` 图标上。
+- **简单**：双击运行，点击“选择文件”或把 PDF / 文件夹拖进窗口；也可以把 PDF 直接拖到程序图标上。
 - **批量**：一次可转换多个 PDF，逐项显示页数与状态。
 - **保留排版**：文字版页面走 `pdf2docx` + PyMuPDF，保留文字、表格、图片和基本段落布局。
 - **扫描件 OCR 可编辑**：扫描页自动用 RapidOCR（PP-OCRv6）+ ONNX Runtime 识别，识别出的文字写入 Word 正文，可直接选中、修改、复制；不再只是一整页图片。
@@ -33,7 +33,7 @@
 
 ## 使用方法
 
-1. 运行 `PDF转Word.exe`。
+1. 运行 `PDF2Word-v1.2.0.exe`（或自行构建的 `dist\PDF2Word.exe`）。
 2. 点击上方“选择文件”，或把 PDF / 含 PDF 的文件夹拖入窗口。
 3. 选择“输出位置”（默认：PDF 所在文件夹）。
 4. 点击“开始转换”。扫描页会显示“OCR 1/2”“OCR 2/2”等进度；完成后可点击“打开输出文件夹”。
