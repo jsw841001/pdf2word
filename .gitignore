@@ -1,0 +1,39 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build output
+build/
+dist/
+*.spec
+*.pdb
+
+# Generated test fixtures and scratch directories
+tests/samples/
+tests/out/
+tests/gui_out/
+tests/exe_out/
+tests/tmp*/
+tests/user_case/
+tests/dense_test.pdf
+tests/*.png
+
+# Local logs and editor/OS files
+PDF2Word-logs/
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets
+.env
+.env.*
