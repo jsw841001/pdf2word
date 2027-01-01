@@ -1,5 +1,11 @@
 # PDF 转 Word
 
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/jsw841001/pdf2word)](https://github.com/jsw841001/pdf2word/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D4.svg)](#)
+
+**⬇️ [下载最新版 PDF2Word-v1.2.0.exe](https://github.com/jsw841001/pdf2word/releases/latest)** · 单文件、完全离线、免安装 · 如果好用，欢迎点个 ⭐ Star
+
 一个本地离线运行的 Windows 桌面小工具：把 PDF 转成可编辑的 Word `.docx`。文字版 PDF 保留原排版；扫描/图片型 PDF 会自动 OCR，把识别结果写成 Word 里可直接修改的文字。
 
 - **版本**：v1.2.0
